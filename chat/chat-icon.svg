@@ -1,9 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160"><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#B3E5FA"/><stop offset="1" stop-color="#E8F7EE"/></linearGradient></defs><rect width="160" height="160" fill="url(#bg)"/><path d="M0 126Q35 108 80 128T160 123V160H0Z" fill="#C8E9D5"/><g fill="#fff" opacity=".65"><ellipse cx="20" cy="23" rx="24" ry="9"/><ellipse cx="142" cy="34" rx="20" ry="8"/></g><g transform="translate(-4 26) rotate(10 48 48) scale(1.19)"><path d="M7 38Q6 14 11 11Q15 9 29 21Q41 18 52 21Q66 8 70 11Q74 15 73 38C82 59 65 69 40 69S-2 59 7 38Z" fill="#323749" stroke="#252938" stroke-width="3.6" stroke-linejoin="round"/>
-<path fill="#ffb2a9" d="M13 28L14 18L22 24ZM58 24L66 18L67 28Z"/>
-<g fill="#fff"><ellipse cx="27" cy="43" rx="3.7" ry="4.9"/><ellipse cx="53" cy="43" rx="3.7" ry="4.9"/></g>
-<g fill="#ffada3"><ellipse cx="17" cy="51" rx="5.6" ry="3.1"/><ellipse cx="63" cy="51" rx="5.6" ry="3.1"/></g>
-<path d="M34 50Q37 54 40 50Q43 54 46 50" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(69 26) rotate(-10 47 48) scale(1.19)"><path d="M7 38Q6 14 11 11Q15 9 29 21Q41 18 52 21Q66 8 70 11Q74 15 73 38C82 59 65 69 40 69S-2 59 7 38Z" fill="#fffefa" stroke="#333642" stroke-width="3.6" stroke-linejoin="round"/>
-<path fill="#ffb2a9" d="M13 28L14 18L22 24ZM58 24L66 18L67 28Z"/>
-<g fill="#ffada3"><ellipse cx="17" cy="51" rx="5.6" ry="3.1"/><ellipse cx="63" cy="51" rx="5.6" ry="3.1"/></g>
-<path d="M23 44Q27 36 31 44M49 44Q53 36 57 44" fill="none" stroke="#333642" stroke-width="3" stroke-linecap="round"/>
-<path d="M34 49Q40 51 46 49C45 58 35 58 34 49Z" fill="#ffada3" stroke="#333642" stroke-width="2.1"/></g><path d="M79 30C74 20 60 24 62 34Q64 40 79 48Q94 40 96 34C98 24 84 20 79 30Z" fill="#F9A5AA" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 160 160">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#9AD9F7"/><stop offset="1" stop-color="#DBEFCF"/></linearGradient></defs>
+<rect width="160" height="160" fill="url(#bg)"/>
+<path d="M0 131Q41 117 80 138T160 126V160H0Z" fill="#AEE0AB"/>
+<!-- Shiro: pressed against the lower right edge -->
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M79 71Q93 22 117 10Q122 9 133 42Q144 37 161 48L181 21Q197 21 195 82C216 123 192 161 157 166C111 176 73 153 78 114Q80 96 79 71Z" fill="#fffefa" stroke="#333642" stroke-width="3.7"/>
+<path d="M102 44Q107 26 117 20L124 42Z" fill="#ffb2a9"/>
+<path d="M109 94Q115 82 121 94M142 95Q148 83 154 95" fill="none" stroke="#333642" stroke-width="4"/>
+<ellipse cx="103" cy="108" rx="9" ry="6" fill="#ffada3"/>
+<ellipse cx="156" cy="110" rx="9" ry="6" fill="#ffada3"/>
+<path d="M119 107Q129 112 139 107C138 122 121 123 119 107Z" fill="#ffada3" stroke="#333642" stroke-width="3"/>
+<!-- Kuro: large foreground face, visibly squeezed along Shiro's cheek -->
+<path d="M-40 51Q-44 7 -22 -21Q-15 -25 11 20Q43 18 64 34Q87 -2 100 1Q107 5 105 49Q116 67 104 89Q98 111 82 125C59 144 8 136 -18 116Q-52 91 -40 51Z" fill="#323749" stroke="#252938" stroke-width="3.8"/>
+<path d="M74 37L96 11Q100 25 97 43Z" fill="#ffb2a9"/>
+<g transform="rotate(13 37 73)">
+<ellipse cx="16" cy="69" rx="6.7" ry="9.7" fill="#fff"/>
+<ellipse cx="60" cy="69" rx="6.7" ry="9.7" fill="#fff"/>
+<ellipse cx="-1" cy="86" rx="13" ry="6.5" fill="#ffada3"/>
+<ellipse cx="80" cy="86" rx="13" ry="6.5" fill="#ffada3"/>
+<path d="M27 86Q33 94 39 86Q45 94 51 86" fill="none" stroke="#fff" stroke-width="4"/>
+</g>
+</g>
+</svg>
